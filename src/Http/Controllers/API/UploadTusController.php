@@ -2,11 +2,11 @@
 
 namespace Tv2regionerne\StatamicLargeAssets\Http\Controllers\API;
 
+use ArthurPatriot\Tus\Facades\Tus;
+use ArthurPatriot\Tus\Helpers\TusFile;
 use Illuminate\Http\Request;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Str;
-use KalynaSolutions\Tus\Facades\Tus;
-use KalynaSolutions\Tus\Helpers\TusFile;
 use Statamic\Facades\AssetContainer;
 use Statamic\Http\Controllers\CP\CpController;
 use Statamic\Http\Resources\CP\Assets\Asset as AssetResource;
